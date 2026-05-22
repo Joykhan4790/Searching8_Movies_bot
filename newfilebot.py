@@ -1,7 +1,7 @@
 from telegram import Update, InlineKeyboardButton, InlineKeyboardMarkup
 from telegram.ext import ApplicationBuilder, CommandHandler, CallbackQueryHandler, MessageHandler, filters, ContextTypes
 
-BOT_TOKEN = "8726968512:AAFPlOSNqaCzOg3L4fUdDJg_KsukAeICyKU"
+BOT_TOKEN = "8726968512:AAHNPy2qUiguPU2d4q5lCpnefpm_lTESOvY"
 
 CHANNEL_1 = "@LinkLover44"
 CHANNEL_2 = "@dhhggvj"
